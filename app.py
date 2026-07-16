@@ -24,7 +24,7 @@ CORS(app)
 def inicio():
     return jsonify({
         "Status":"API online e funcionando corretamente!", 
-        "Autor":"Yuri"
+        "Autor":"Fabio"
         
     })
 
